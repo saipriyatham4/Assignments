@@ -1,0 +1,2 @@
+saipriyatham4@gmail.com
+git remote add origin https://github.com/saipriyatham4/Assignments.git
